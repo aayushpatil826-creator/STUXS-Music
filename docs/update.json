@@ -1,18 +1,18 @@
 {
-  "latestVersion": "3.0.0",
-  "latestVersionCode": 100,
-  "minimumSupportedVersionCode": 100,
-  "releaseDate": "2026-12-05",
-  "apkUrl": "https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
-  "apkSize": 55896141,
-  "sha256": "2f702ba756f95fbf98b417fd1038e5814fb69d36dc1e70c8bfe86c63507069a7",
-  "mandatory": true,
-  "title": "STUXS Music 3.0 — Uninstall Old App First",
-  "releaseNotes": [
-    "STEP 1: Tap Update Now (or open the link below) to download STUXS Music 3.0.0 APK.",
-    "STEP 2: UNINSTALL this old STUXS Music 2.0 app first (required because 3.0 is an all-new native app with a new signing key).",
-    "STEP 3: Open the downloaded STUXS-Music-3.0.0.apk from your Downloads folder to install.",
-    "Direct auto-download link: https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
-    "All your STUXS Account playlists sync automatically when you sign in on 3.0!"
-  ]
+    "latestVersion":  "3.0.0",
+    "latestVersionCode":  100,
+    "minimumSupportedVersionCode":  100,
+    "releaseDate":  "2026-12-05",
+    "apkUrl":  "https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
+    "apkSize":  55899885,
+    "sha256":  "578002a3f2f138274cc0e0b787a30e8301f4f746f71cb92ff4dea2d26be65b2e",
+    "mandatory":  true,
+    "title":  "STUXS Music 3.0 â€” Uninstall Old App First",
+    "releaseNotes":  [
+                         "STEP 1: Tap Update Now (or open the link below) to download STUXS Music 3.0.0 APK.",
+                         "STEP 2: UNINSTALL this old STUXS Music 2.0 app first (required because 3.0 is an all-new native app with a new signing key).",
+                         "STEP 3: Open the downloaded STUXS-Music-3.0.0.apk from your Downloads folder to install.",
+                         "Direct auto-download link: https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
+                         "All your STUXS Account playlists sync automatically when you sign in on 3.0!"
+                     ]
 }

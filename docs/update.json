@@ -1,18 +1,18 @@
 {
   "latestVersion": "3.0.0",
   "latestVersionCode": 100,
-  "minimumSupportedVersionCode": 1,
+  "minimumSupportedVersionCode": 100,
   "releaseDate": "2026-12-05",
   "apkUrl": "https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
-  "apkSize": 56070997,
-  "sha256": "f4eec0504aa7efafde0095c92c870f192472686204ce25ce0c73f0f71bdce0f5",
-  "mandatory": false,
+  "apkSize": 55896141,
+  "sha256": "2f702ba756f95fbf98b417fd1038e5814fb69d36dc1e70c8bfe86c63507069a7",
+  "mandatory": true,
   "title": "STUXS Music 3.0 — Uninstall Old App First",
   "releaseNotes": [
-    "IMPORTANT: Please UNINSTALL the old STUXS Music 2.0 app first, then install STUXS Music 3.0.",
-    "Direct download link (starts download automatically): https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
-    "All-new native Kotlin & Jetpack Compose app with smooth 120fps performance",
-    "STUXS Account sign-in with automatic Supabase playlist sync from STUXS Music 2.0",
-    "New STUXS Now Playing screen, floating pill navigation bar, and quick-access playlists"
+    "STEP 1: Tap Update Now (or open the link below) to download STUXS Music 3.0.0 APK.",
+    "STEP 2: UNINSTALL this old STUXS Music 2.0 app first (required because 3.0 is an all-new native app with a new signing key).",
+    "STEP 3: Open the downloaded STUXS-Music-3.0.0.apk from your Downloads folder to install.",
+    "Direct auto-download link: https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
+    "All your STUXS Account playlists sync automatically when you sign in on 3.0!"
   ]
 }

@@ -1,19 +1,18 @@
 {
-    "latestVersion":  "3.0.0",
-    "latestVersionCode":  100,
-    "minimumSupportedVersionCode":  1,
-    "releaseDate":  "2026-12-05",
-    "apkUrl":  "https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
-    "apkSize":  55904432,
-    "sha256":  "6f8024898cc85aaf6ed1cb8459a867f1365e84d2019bb77023945f13c10517b5",
-    "mandatory":  false,
-    "title":  "STUXS Music 3.0 â€” All-New Native App",
-    "releaseNotes":  [
-                         "All-new native Kotlin \u0026 Jetpack Compose app with smooth 120fps performance",
-                         "Redesigned STUXS Music dark navy, purple, and cyan theme with new app icon",
-                         "New STUXS Now Playing screen, floating pill navigation bar, and quick-access playlists on Home",
-                         "STUXS Account sign-in with automatic Supabase playlist sync from STUXS Music 2.0",
-                         "YouTube Music + JioSaavn playback, 10-band EQ, AutoEq, 8D audio, synced lyrics, and M3U/M3U8 import",
-                         "Built-in GitHub Releases update checker in Settings"
-                     ]
+  "latestVersion": "3.0.0",
+  "latestVersionCode": 100,
+  "minimumSupportedVersionCode": 1,
+  "releaseDate": "2026-12-05",
+  "apkUrl": "https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
+  "apkSize": 56070997,
+  "sha256": "f4eec0504aa7efafde0095c92c870f192472686204ce25ce0c73f0f71bdce0f5",
+  "mandatory": false,
+  "title": "STUXS Music 3.0 — Uninstall Old App First",
+  "releaseNotes": [
+    "IMPORTANT: Please UNINSTALL the old STUXS Music 2.0 app first, then install STUXS Music 3.0.",
+    "Direct download link (starts download automatically): https://github.com/aayushpatil826-creator/STUXS-Music/releases/download/v3.0.0/STUXS-Music-3.0.0.apk",
+    "All-new native Kotlin & Jetpack Compose app with smooth 120fps performance",
+    "STUXS Account sign-in with automatic Supabase playlist sync from STUXS Music 2.0",
+    "New STUXS Now Playing screen, floating pill navigation bar, and quick-access playlists"
+  ]
 }
